@@ -1,1 +1,1 @@
-Welcome to the informatics wiki!
+Welcome to the EasyUse wiki!
